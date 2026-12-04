@@ -306,7 +306,9 @@ El informe [docs/rabbitmq-productor-consumidor.md](docs/rabbitmq-productor-consu
 
 ## Checklist académico
 
-[`docs/informe.md`](docs/informe.md) es el informe de entrega: explica con diagramas, fragmentos de código y capturas cómo se implementaron la arquitectura en n capas, los componentes con y sin estado, la internacionalización y la validación con expresiones regulares. [`docs/checklist-academico.md`](docs/checklist-academico.md) muestra, con archivo y línea, cómo cumple el proyecto cada requisito del checklist: arquitectura en n capas, componentes con y sin estado, menú desplegable de idioma y validación del formulario de acceso con expresiones regulares.
+[`docs/informe-final.md`](docs/informe-final.md) (también en [Word](docs/informe-final.docx)) es el informe del proyecto final. Presenta la arquitectura en n capas con cuatro tecnologías en funcionamiento: servicios REST, Web Workers, llamadas asíncronas y JWT. Para REST incluye un ciclo CRUD real con `curl` contra la API, con sus códigos de error, y resume además lo que se entregó en el parcial.
+
+[`docs/informe.md`](docs/informe.md) es el informe del parcial: explica con diagramas, fragmentos de código y capturas cómo se implementaron la arquitectura en n capas, los componentes con y sin estado, la internacionalización y la validación con expresiones regulares. [`docs/checklist-academico.md`](docs/checklist-academico.md) muestra, con archivo y línea, cómo cumple el proyecto cada requisito del checklist: arquitectura en n capas, componentes con y sin estado, menú desplegable de idioma y validación del formulario de acceso con expresiones regulares.
 
 ## Despliegue con Dokploy
 
